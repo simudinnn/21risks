@@ -2,12 +2,12 @@
   "id": "./",
   "name": "21risks",
   "short_name": "21risks",
-  "description": "A strategic card game for 2\u20134 players.",
+  "description": "Reach exactly 21, take risks and outplay your friends. A fast card game for 2–4 players, solo or in private online rooms.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#181c1b",
-  "theme_color": "#181c1b",
+  "background_color": "#202922",
+  "theme_color": "#202922",
   "icons": [
     {
       "src": "icon-192.png",
