@@ -2,12 +2,12 @@
   "id": "./",
   "name": "21risks",
   "short_name": "21risks",
-  "description": "Reach exactly 21, take risks and outplay your friends. A fast card game for 2–4 players, solo or in private online rooms.",
+  "description": "Reach exactly 21, take risks and outplay your friends. A fast card game for 2\u20134 players, solo or in private online rooms.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#202922",
-  "theme_color": "#202922",
+  "background_color": "#e7ebdf",
+  "theme_color": "#e7ebdf",
   "icons": [
     {
       "src": "icon-192.png",
